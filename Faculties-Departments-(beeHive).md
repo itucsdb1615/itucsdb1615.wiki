@@ -1,4 +1,3 @@
-# Faculties/Departments (beeHive)
 
  Under the Faculties/Departments page,  
 ### Students can
