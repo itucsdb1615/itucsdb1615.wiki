@@ -13,5 +13,7 @@
 * discuss about their questions.
 
 
+##  Milestone 2
 
+![Milestone2- Faculties/Departments Page](http://i.hizliresim.com/RQl1mR.jpg)
 
