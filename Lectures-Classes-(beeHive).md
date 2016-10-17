@@ -5,5 +5,5 @@ Under the Lectures/Classes page, after the users sign in, they can enter the CRN
 
 ## Milestone 2
 
-![Milestone 2-Lectures page of beeHive](http://i68.tinypic.com/2n19wfl.jpg)
+![Milestone 2-Lectures page of beeHive](http://i.hizliresim.com/Mk3pNa.jpg)
 
