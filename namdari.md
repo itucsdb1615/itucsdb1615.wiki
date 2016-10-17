@@ -1,7 +1,5 @@
 # Milestone 2
 
-![](http://imgur.com/a/R5LTq)
-
-![](http://imgur.com/a/nhRoc)
+![](http://i.hizliresim.com/Y47kV6.png)
 
 ![](http://i.hizliresim.com/Mk3p1N.png)
