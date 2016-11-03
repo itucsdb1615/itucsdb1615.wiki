@@ -4,7 +4,7 @@ INSERT method implemented in this page, user can post what ever they want by pre
 
 ![](http://i.hizliresim.com/A3RdLq.png)
 
-UPDATE, DELETE and SELECT methods implemented in this page which represents the post's configuration. Users can come to this page by pressing the "Post configuration" button in the profile page. Post entity is not dynamic at this moment. Meaning, we can only update or delete one post which is implemented in _"server.py"_. Search method compares with given content to all the posts in the table. If ant post found, it will be printed to the bottom of the page for now.
+UPDATE, DELETE and SELECT methods implemented in this page which represents the post's configuration. Users can come to this page by pressing the "Post Settings" button in the profile page. Post entity is not dynamic at this moment. Meaning, we can only update or delete one post which is implemented in _"server.py"_. Search method compares with given content to all the posts in the table. If any post found, it will be printed to the bottom of the page for now.
 
 ![](http://i.hizliresim.com/znP734.png)
 
