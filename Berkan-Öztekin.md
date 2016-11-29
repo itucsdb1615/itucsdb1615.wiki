@@ -2,7 +2,7 @@
 In this milestone, departmentlist and departments tables are connected by foreign key and ADD, UPDATE, SEARCH AND DELETE operations are working without taking username from users. These operations can be tested after login by visiting [this page.](http://itucsdb1615.mybluemix.net/faculty)
 
 
-Logged in User : berkanoztekin
+Logged in User for the pictures below : berkanoztekin
 ### Image After ADD Operation
 ![Milestone5-1](http://i.hizliresim.com/Jqp8Wn.jpg)
 ### Image After UPDATE Operation
