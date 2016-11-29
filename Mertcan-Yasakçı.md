@@ -1,8 +1,8 @@
 # Milestone 5
 On the settings page, I handled the relation between USERS table and LOST table. Users can add and remove lost items for themselves. They don't need to enter their usernames.
-A user do not need to enter his username. Delete user directly deletes the current user.
-Update user, only updates the current user's information.
-A user can search other users by their usernames.
+* A user do not need to enter his username. Delete user directly deletes the current user.
+* Update user, only updates the current user's information.
+* A user can search other users by their usernames.
 ![](http://i.imgur.com/o6hozx4.png)
 
 ***
