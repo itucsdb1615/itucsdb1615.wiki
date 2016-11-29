@@ -8,6 +8,18 @@ On the settings page, I handled the relation between USERS table and LOST table.
 * Update item, updates the item selected with radio button.
 * Delete item, deletes the selected item(s).
 ![](http://i.imgur.com/o6hozx4.png)
+* Always shows sthe current items
+![](http://i.imgur.com/F5Nicjo.png)
+* To update informations of item first select it, then enter new information
+![](http://i.imgur.com/RUHVo5g.png)
+* Updated item appears as last item
+![](http://i.imgur.com/YxXUDCa.png)
+* To delete select item. You can choose multiple items to delete.
+![](http://i.imgur.com/zsD8GiA.png)
+* Deleted items removed from the database
+![](http://i.imgur.com/xdKAV90.png)
+
+* Note: CRUD for USERS table are already implemented for Milestone 4. In Milestone 5, I changed some parts to not to ask user to enter username for deleting and updating. However, search and create functions still needs username because otherwise it is not logical.
 
 ***
 
