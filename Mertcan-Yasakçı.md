@@ -1,3 +1,9 @@
+# Milestone 5
+On the settings page, I handled the relation between USERS table and LOST table. Users can add and remove lost items for themselves. They don't need to enter their usernames.
+![](http://i.imgur.com/o6hozx4.png)
+
+***
+
 # Milestone 4
 * INSERT INTO operation implemented in [sign up page](http://itucsdb1615.mybluemix.net/signup). In this page, a new user is created with supplied informations. After a succesful submit, page redirects user to [profile page](http://itucsdb1615.mybluemix.net/profile).
 ![Sign up page](http://i.imgur.com/ABPBWT0.png)
