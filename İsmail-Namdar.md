@@ -1,4 +1,4 @@
-# Milestone 4
+# Milestone 5
 
 _Image 1_
 
@@ -14,7 +14,7 @@ _Image 2_
 
 ![Post Configuration](http://i.hizliresim.com/77odnP.png)
 
-This image (image 2) represents the post's all data. If user presses the blue button on image 1, he/she will be directed to this page. This page will print datas for pressed post. There are 2 implemented methods here: delete and update.
+This image (image 2) represents the post's all data. If user presses the blue button on image 1, he/she will be directed to this page. This page will print all the datas for pressed post. There are 2 implemented methods here: delete and update.
 
 If user wants to search a specific post he/she needs to go to search.html by pressing search icon which located top left corner in the 'navbar'.
 
@@ -28,7 +28,24 @@ _Image 4_
 
 ![beeHive is awesome](http://i.hizliresim.com/Pn5Njb.png)
 
-If user clicks the "beeHive is awesome" link in the image 1, he/she will be directed to this page (image 4). This page contains posts and title's information. Again user can post here by clicking "Send a Post" button. Post will be created and will inserted to POST table. However, post's id will insert both FEED and HOTTITLECAST table which that table casts HOTTITLEID with POSTID. Also here user can update or delete the title. Creating title is mentioned in the image 1 section.
+If user clicks the "beeHive is awesome" link in the image 1, he/she will be directed to this page (image 4). This page contains posts and title's information. Again user can post here by clicking "Send a Post" button. Post will be created and will inserted to POST table. However, post's id will insert both FEED and HOTTITLECAST table which that table casts HOTTITLEID with POSTID. Also here user can update or delete the title. 
+Creating title is mentioned in the below of image 1.
+
+_Image 5_
+
+![image5](http://i.hizliresim.com/R1J4v6.png)
+
+As mentioned above, creating post under the hot titles will also created and inserted to FEED table. Image 5 shows the profile page. Created posts ("Post number 1" and "Post number 2") will also show up in timeline.
+
+Title Update is shown in the image 6 and image 7
+
+_Image 6_
+_Normal version_
+![Normal version](http://i.hizliresim.com/6rZEWP.png)
+_Updated version_
+_Image 6_
+
+![Updated version](http://i.hizliresim.com/jX4abr.png)
  
 # Milestone 4
 
