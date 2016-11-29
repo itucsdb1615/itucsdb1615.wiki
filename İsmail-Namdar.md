@@ -1,5 +1,37 @@
 # Milestone 4
 
+_Image 1_
+
+![Profile Page UI](http://i.hizliresim.com/5L8Xvd.png)
+
+As shown in the image 1 profile page gathers all the necessary data for logged in user such as lectures, user info, branches, hot titles and posts. All the posts come from FEED table which represents the timeline of a user.
+
+In the top middle of the page there is a "Send a Post" method which will insert the data to POST table and post's id to FEED table. 
+
+Also, in the hot titles section, user can create a new title.
+
+_Image 2_
+
+![Post Configuration](http://i.hizliresim.com/77odnP.png)
+
+This image (image 2) represents the post's all data. If user presses the blue button on image 1, he/she will be directed to this page. This page will print datas for pressed post. There are 2 implemented methods here: delete and update.
+
+If user wants to search a specific post he/she needs to go to search.html by pressing search icon which located top left corner in the 'navbar'.
+
+_Image 3_
+
+![Search](http://i.hizliresim.com/o0ApMq.png)
+
+This page is search.html. If the given content matches any post it will printed in here otherwise "Post is not found." message will printed.
+
+_Image 4_
+
+![beeHive is awesome](http://i.hizliresim.com/Pn5Njb.png)
+
+If user clicks the "beeHive is awesome" link in the image 1, he/she will be directed to this page (image 4). This page contains posts and title's information. Again user can post here by clicking "Send a Post" button. Post will be created and will inserted to POST table. However, post's id will insert both FEED and HOTTITLECAST table which that table casts HOTTITLEID with POSTID. Also here user can update or delete the title. Creating title is mentioned in the image 1 section.
+ 
+# Milestone 4
+
 INSERT method implemented in this page, user can post what ever they want by pressing _"Send a post"_ button
 
 ![](http://i.hizliresim.com/A3RdLq.png)
