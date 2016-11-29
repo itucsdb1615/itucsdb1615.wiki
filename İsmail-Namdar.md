@@ -1,5 +1,7 @@
 # Milestone 5
 
+Before the explanation of my work. In order to login the site, we can use either the user @namdar (email is "namdar@yahoo.com" and password is "deneme") or @mcanyasakci (email is "yasakci@itu.edu.tr" and password is "leblebi").
+
 _Image 1_
 
 ![Profile Page UI](http://i.hizliresim.com/5L8Xvd.png)
