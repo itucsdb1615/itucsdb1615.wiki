@@ -3,6 +3,10 @@ On the settings page, I handled the relation between USERS table and LOST table.
 * A user do not need to enter his username. Delete user directly deletes the current user.
 * Update user, only updates the current user's information.
 * A user can search other users by their usernames.
+
+* Create item, creates an item for current user.
+* Update item, updates the item selected with radio button.
+* Delete item, deletes the selected item(s).
 ![](http://i.imgur.com/o6hozx4.png)
 
 ***
