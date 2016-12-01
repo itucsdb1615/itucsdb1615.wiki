@@ -10,6 +10,8 @@ As shown in the image 1 profile page gathers all the necessary data for logged i
 
 In the top middle of the page there is a "Send a Post" method which will insert the data to POST table and post's id to FEED table. 
 
+FEED table will be meaningful when people can follow each other. With this property, FEED table also connects the others' post to user so that, user can see not only his/her own post but also followed persons' post.
+
 Also, in the hot titles section, user can create a new title.
 
 _Image 2_
