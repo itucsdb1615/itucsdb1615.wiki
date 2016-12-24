@@ -15,8 +15,8 @@ In delete part when user enters branch name or user name that does not exist in 
 ![](http://i.hizliresim.com/OVR6JD.png)
 
 
-Also user can reach news from any branch ![](http://hizliresim.com/zaBO4D)
+Also user can reach news from any branch ![](http://i.hizliresim.com/zaBO4D.png)
 
 and if user subscribed that branch can share things about branch
 
-![](http://hizliresim.com/77NW7W)
+![](http://i.hizliresim.com/77NW7W.png)
